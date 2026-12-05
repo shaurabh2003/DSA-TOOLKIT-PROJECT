@@ -315,6 +315,7 @@ public class DsaToolkit {
         }
     }
       // ====== Small demo / menu ======
+    // Display tha output to use this line
     public static void main(String[] args){
         while(true){
             System.out.println("\n--- DSA Toolkit Menu ---");
