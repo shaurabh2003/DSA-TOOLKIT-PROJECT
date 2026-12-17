@@ -96,7 +96,7 @@ public class DsaToolkit {
             }
     }
     
-     // ====== Queue (circular array) ======
+     // base code ====== Queue (circular array) ======
     static class CircularQueue{
         int[] a; int head=0, tail=0, size=0;
         CircularQueue(int cap){ 
@@ -125,7 +125,7 @@ public class DsaToolkit {
              }
     }
     
-    // ====== Binary Search Tree ======
+    // ====== Binary Search Tree using root======
     static class BST{
         class Node{ int val; Node left,right; Node(int v){val=v;} }
         Node root;
@@ -192,7 +192,7 @@ public class DsaToolkit {
             }
     }
     
-     // ====== Graph (adj list) with BFS/DFS ======
+     // ====== Graph (adj list) with BFS/DFS done ======
     static class Graph{
         int n; 
         ArrayList<Integer>[] adj;
