@@ -71,7 +71,7 @@ javac DsaToolkit.java
 ### 4. Run the program
 
 ```bash
-java DsaToolkit
+java DsaToolkit best project
 ```
 ## 🎯 Purpose
 
@@ -83,7 +83,7 @@ The main purpose of this project is to provide a single platform where students 
 - Improve problem-solving skills
 - Revise important DSA topics
 
-## 🔮 Future Improvements
+## 🔮 Future Improvements good
 
 - Add more DSA algorithms
 - Add a graphical user interface
