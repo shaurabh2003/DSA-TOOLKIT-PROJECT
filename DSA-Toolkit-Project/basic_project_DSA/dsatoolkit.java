@@ -392,7 +392,7 @@ public class DsaToolkit {
          System.out.print("Inorder after delete: "); 
          t.inorder(); 
     }
-
+// this project basic concepts of dsa 
     static void graphDemo(){ 
         Graph g = new Graph(6);
          g.addEdge(0,1); 
